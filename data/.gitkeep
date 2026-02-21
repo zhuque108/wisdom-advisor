@@ -1,0 +1,5 @@
+# 数据存储目录
+此目录用于存储:
+- memories.db: SQLite数据库
+- logs/: 日志文件
+- exports/: 导出的数据文件
